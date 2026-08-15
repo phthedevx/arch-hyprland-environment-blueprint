@@ -1,0 +1,20 @@
+# =============================================================================
+# Serviços do systemd habilitados
+# Gerado em: 2026-08-15
+# =============================================================================
+
+# --- Serviços do Sistema (system) ---
+bluetooth.service
+NetworkManager.service
+NetworkManager-dispatcher.service
+NetworkManager-wait-online.service
+postgresql.service
+power-profiles-daemon.service
+sddm.service
+systemd-timesyncd.service
+thermald.service
+
+# --- Serviços do Usuário (user) ---
+pipewire.service
+pipewire-pulse.service
+wireplumber.service
