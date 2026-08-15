@@ -1,0 +1,37 @@
+# =============================================================================
+# .gitignore - Arch Linux Hyprland Dotfiles
+# =============================================================================
+
+# --- Caches e Logs ---
+*.log
+*.swp
+*.swo
+*~
+.cache/
+__pycache__/
+*.pyc
+
+# --- Sockets e Locks ---
+*.sock
+*.socket
+*.lock
+*.pid
+
+# --- Tmux Plugins (gerenciados pelo TPM em runtime) ---
+.tmux/plugins/
+
+# --- Nvim state (gerenciado pelo lazy.nvim) ---
+.config/nvim/lazy-lock.json
+
+# --- Arquivos temporários do editor ---
+*.bak
+*.save
+*.orig
+*.tmp
+
+# --- Node modules (caso existam) ---
+node_modules/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
