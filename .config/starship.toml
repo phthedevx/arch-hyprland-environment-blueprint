@@ -1,0 +1,38 @@
+# --- CONFIGURAÇÃO CHIDORI MINIMAL ---
+
+# Adiciona uma linha em branco antes do prompt para respirar
+add_newline = true
+
+# Ordem dos módulos (o que aparece na tela)
+format = """
+[╭─](bold #5e81ac)$directory$git_branch$git_status
+[╰─](bold #5e81ac)$character
+"""
+
+# Configuração do Diretório (Pasta atual)
+[directory]
+style = "bold cyan"
+read_only = " 🔒"
+truncation_length = 3
+truncate_to_repo = false
+
+# Configuração do Caractere (A "Setinha")
+[character]
+# O raio (⚡) fica azul ciano se o comando der certo
+success_symbol = "[⚡](bold cyan)"
+# Fica vermelho se der erro
+error_symbol = "[✖](bold red)"
+# Muda para verde se estiver no modo VIM
+vimcmd_symbol = "[N](bold green)"
+
+# Configuração do Git (Só aparece se estiver numa pasta git)
+[git_branch]
+symbol = " "
+style = "bold purple"
+
+[git_status]
+style = "bold red"
+
+# Desativar coisas que poluem a "Aura" (versão do node, java, etc.)
+[package]
+disabled = true
